@@ -1,5 +1,5 @@
 
-password = input("Enter a sample password (do not use a real password): ")
+password = input("Enter a sample password: ")
 
 if not password:
     print("Please enter a password.")
@@ -88,5 +88,3 @@ print("Score:", score, "/5")
 print("Strength:", strength)
 print("=====================================")
 
-
-print("=====================================")
